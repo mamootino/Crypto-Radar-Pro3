@@ -1,0 +1,16 @@
+name = "crypto-radar-pro3"
+main = "src/index.js"
+compatibility_date = "2026-12-22"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+APP_ENV = "research"
+WATCHLIST = "BTCUSDT,ETHUSDT,SOLUSDT"
+
+# Before production:
+# 1) Create a D1 database and bind it as DB.
+# 2) Add persistent signal deduplication and scan-health records.
+# 3) Configure a Web Push provider and VAPID keys as secrets.
+# 4) Validate free-tier limits and exchange API terms.
